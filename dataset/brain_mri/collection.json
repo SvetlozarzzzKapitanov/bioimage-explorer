@@ -1,0 +1,16 @@
+{
+  "title": "ЯМР на главен мозък — тумори",
+  "description": "Т1 ЯМР с контраст, три вида мозъчни тумори (Cheng et al., 2015). Галерията и заявките са от различни пациенти.",
+  "source": "https://doi.org/10.6084/m9.figshare.1512427",
+  "methods": [
+    "hog",
+    "resnet50-imagenet"
+  ],
+  "default_method": "hog",
+  "labels": {
+    "meningioma": "Менингиом",
+    "glioma": "Глиом",
+    "pituitary": "Тумор на хипофизата"
+  },
+  "order": 2
+}
