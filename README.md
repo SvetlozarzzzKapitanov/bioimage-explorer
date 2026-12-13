@@ -8,7 +8,7 @@ Desktop приложение за **извличане на сходни био�
 
 ## Стартиране
 
-**Готово приложение (без Python):** папката `BioImage Explorer` съдържа `BioImage Explorer.exe`, данните, изчислените индекси и теглата на невронните мрежи. Копира се цялата папка (например на флашка) и се стартира `.exe` файлът. Не е нужен интернет.
+**Готово приложение (без Python):** изтеглете трите zip файла от [последната версия](https://github.com/SvetlozarzzzKapitanov/bioimage-explorer/releases/latest), разархивирайте ги в една и съща папка и стартирайте `BioImage Explorer\BioImage Explorer.exe` (Windows 10/11, 64-bit). Папката съдържа програмата, данните, изчислените индекси и теглата на невронните мрежи, затова не е нужен интернет; може да се копира цялата, например на флашка.
 
 **От изходния код** — Windows PowerShell, от папката на проекта (Python 3.11+, проверено с 3.13):
 
@@ -22,7 +22,7 @@ py -3.13 -m venv .venv
 
 `requirements-tested.txt` съдържа точните версии, с които е проверено. При първото използване DenseNet121 изтегля теглата си (~30 MB) в `%USERPROFILE%\.torchxrayvision`, а ResNet50 — в кеша на PyTorch. Данните не са в хранилището; създават се със скриптовете в `scripts/` (вижте „Колекции и данни“).
 
-**Пакетиране:** `packaging\build.cmd` създава папката `BioImage Explorer` до папката на проекта с PyInstaller и копира в нея данните, индексите и теглата.
+**Пакетиране:** `packaging\build.cmd` създава папката `BioImage Explorer` до папката на проекта с PyInstaller и копира в нея данните, индексите и теглата. `packaging\make_release.cmd` я архивира за GitHub release: програмата и всяка колекция в отделен zip, защото GitHub приема файлове до 2 GiB.
 
 ## Как работи алгоритъмът
 
@@ -152,7 +152,7 @@ scripts/
   prepare_chest_xray.py  гръдни рентгенографии: разделяне 80/20 по пациент
   prepare_brain_mri.py   ЯМР на мозък: изтегляне и разделяне по пациент
   evaluate.py            сравнение на методите за всяка колекция → docs/
-packaging/               PyInstaller: bioimage.spec, build.cmd
+packaging/               PyInstaller: bioimage.spec, build.cmd, make_release.cmd
 tests/                   pytest: търсене, кеш, методи, интерфейс
 ```
 
