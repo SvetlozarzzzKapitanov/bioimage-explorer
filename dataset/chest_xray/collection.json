@@ -1,0 +1,16 @@
+{
+  "title": "Гръдни рентгенографии",
+  "description": "Детски гръдни рентгенографии (Kermany et al., 2018), норма или пневмония.",
+  "source": "https://data.mendeley.com/datasets/rscbjbr9sj/2",
+  "methods": [
+    "densenet121-xrv",
+    "resnet50-imagenet",
+    "hog"
+  ],
+  "default_method": "densenet121-xrv",
+  "labels": {
+    "NORMAL": "Норма",
+    "PNEUMONIA": "Пневмония"
+  },
+  "order": 1
+}

@@ -1,0 +1,9 @@
+PySide6>=6.8,<7
+numpy>=2.1,<3
+Pillow>=11,<14
+scikit-image>=0.25,<0.27
+torch>=2.5
+torchvision>=0.20
+torchxrayvision>=1.3
+h5py>=3.10
+pytest>=8,<10

@@ -1,0 +1,224 @@
+{
+  "date": "2026-12-14 00:18",
+  "python": "3.13.15",
+  "machine": "AMD64 Family 23 Model 113 Stepping 0, AuthenticAMD",
+  "collections": {
+    "chest_xray": {
+      "title": "Гръдни рентгенографии",
+      "labels": {
+        "NORMAL": "Норма",
+        "PNEUMONIA": "Пневмония"
+      },
+      "methods": {
+        "densenet121-xrv": {
+          "per_label": {
+            "NORMAL": {
+              "queries": 316,
+              "random_baseline": 0.27108821635544106,
+              "P@1": 0.9050632911392406,
+              "P@5": 0.8778481012658228,
+              "P@10": 0.8718354430379747
+            },
+            "PNEUMONIA": {
+              "queries": 849,
+              "random_baseline": 0.7289117836445589,
+              "P@1": 0.9528857479387515,
+              "P@5": 0.9432273262661955,
+              "P@10": 0.937809187279152
+            }
+          },
+          "macro": {
+            "P@1": 0.928974519538996,
+            "P@5": 0.9105377137660091,
+            "P@10": 0.9048223151585633,
+            "random_baseline": 0.5
+          },
+          "max_query_gallery_similarity": 0.9892611503601074,
+          "near_duplicates_over_0.99": 0,
+          "gallery_images": 4659,
+          "query_images": 1165,
+          "feature_dim": 1024,
+          "query_seconds": 0.17898105333297282
+        },
+        "resnet50-imagenet": {
+          "per_label": {
+            "NORMAL": {
+              "queries": 316,
+              "random_baseline": 0.27108821635544106,
+              "P@1": 0.8481012658227848,
+              "P@5": 0.8367088607594937,
+              "P@10": 0.8243670886075949
+            },
+            "PNEUMONIA": {
+              "queries": 849,
+              "random_baseline": 0.7289117836445589,
+              "P@1": 0.9363957597173145,
+              "P@5": 0.9215547703180212,
+              "P@10": 0.9154299175500589
+            }
+          },
+          "macro": {
+            "P@1": 0.8922485127700497,
+            "P@5": 0.8791318155387575,
+            "P@10": 0.8698985030788269,
+            "random_baseline": 0.5
+          },
+          "max_query_gallery_similarity": 0.9701504111289978,
+          "near_duplicates_over_0.99": 0,
+          "gallery_images": 4659,
+          "query_images": 1165,
+          "feature_dim": 2048,
+          "query_seconds": 0.13190979999975147
+        },
+        "hog": {
+          "per_label": {
+            "NORMAL": {
+              "queries": 316,
+              "random_baseline": 0.27108821635544106,
+              "P@1": 0.8354430379746836,
+              "P@5": 0.8012658227848102,
+              "P@10": 0.789873417721519
+            },
+            "PNEUMONIA": {
+              "queries": 849,
+              "random_baseline": 0.7289117836445589,
+              "P@1": 0.9257950530035336,
+              "P@5": 0.9060070671378092,
+              "P@10": 0.8965842167255594
+            }
+          },
+          "macro": {
+            "P@1": 0.8806190454891085,
+            "P@5": 0.8536364449613096,
+            "P@10": 0.8432288172235392,
+            "random_baseline": 0.5
+          },
+          "max_query_gallery_similarity": 0.9437216520309448,
+          "near_duplicates_over_0.99": 0,
+          "gallery_images": 4659,
+          "query_images": 1165,
+          "feature_dim": 8100,
+          "query_seconds": 0.045690576666675045
+        }
+      },
+      "macro_P@5_differences": {
+        "resnet50-imagenet - densenet121-xrv": {
+          "difference": -0.03140589822725172,
+          "ci95": [
+            -0.04671424684289783,
+            -0.015859546227132443
+          ]
+        },
+        "hog - densenet121-xrv": {
+          "difference": -0.05690126880469949,
+          "ci95": [
+            -0.0735754741244353,
+            -0.04065673875445423
+          ]
+        },
+        "hog - resnet50-imagenet": {
+          "difference": -0.02549537057744778,
+          "ci95": [
+            -0.04025500961667486,
+            -0.011644516631629175
+          ]
+        }
+      }
+    },
+    "brain_mri": {
+      "title": "ЯМР на главен мозък — тумори",
+      "labels": {
+        "meningioma": "Менингиом",
+        "glioma": "Глиом",
+        "pituitary": "Тумор на хипофизата"
+      },
+      "methods": {
+        "resnet50-imagenet": {
+          "per_label": {
+            "glioma": {
+              "queries": 286,
+              "random_baseline": 0.46740467404674046,
+              "P@1": 0.9020979020979021,
+              "P@5": 0.8839160839160839,
+              "P@10": 0.8636363636363636
+            },
+            "meningioma": {
+              "queries": 149,
+              "random_baseline": 0.22919229192291923,
+              "P@1": 0.6241610738255033,
+              "P@5": 0.5154362416107383,
+              "P@10": 0.47449664429530203
+            },
+            "pituitary": {
+              "queries": 190,
+              "random_baseline": 0.3034030340303403,
+              "P@1": 0.9,
+              "P@5": 0.8968421052631579,
+              "P@10": 0.8926315789473684
+            }
+          },
+          "macro": {
+            "P@1": 0.8087529919744685,
+            "P@5": 0.7653981435966601,
+            "P@10": 0.7435881956263447,
+            "random_baseline": 0.3333333333333333
+          },
+          "max_query_gallery_similarity": 0.9460053443908691,
+          "near_duplicates_over_0.99": 0,
+          "gallery_images": 2439,
+          "query_images": 625,
+          "feature_dim": 2048,
+          "indexing_seconds_per_image": 0.07441391582615593,
+          "query_seconds": 0.1236760499998733
+        },
+        "hog": {
+          "per_label": {
+            "glioma": {
+              "queries": 286,
+              "random_baseline": 0.46740467404674046,
+              "P@1": 0.8776223776223776,
+              "P@5": 0.8727272727272727,
+              "P@10": 0.8601398601398601
+            },
+            "meningioma": {
+              "queries": 149,
+              "random_baseline": 0.22919229192291923,
+              "P@1": 0.6845637583892618,
+              "P@5": 0.6161073825503356,
+              "P@10": 0.5778523489932886
+            },
+            "pituitary": {
+              "queries": 190,
+              "random_baseline": 0.3034030340303403,
+              "P@1": 0.9421052631578948,
+              "P@5": 0.9231578947368421,
+              "P@10": 0.9121052631578948
+            }
+          },
+          "macro": {
+            "P@1": 0.834763799723178,
+            "P@5": 0.8039975166714836,
+            "P@10": 0.7833658240970145,
+            "random_baseline": 0.3333333333333333
+          },
+          "max_query_gallery_similarity": 0.9264159202575684,
+          "near_duplicates_over_0.99": 0,
+          "gallery_images": 2439,
+          "query_images": 625,
+          "feature_dim": 8100,
+          "indexing_seconds_per_image": 0.022918098277984456,
+          "query_seconds": 0.023831489999914388
+        }
+      },
+      "macro_P@5_differences": {
+        "hog - resnet50-imagenet": {
+          "difference": 0.03859937307482344,
+          "ci95": [
+            0.014572655885266265,
+            0.06276803274436618
+          ]
+        }
+      }
+    }
+  }
+}

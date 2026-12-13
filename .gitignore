@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+.cache/
+.idea/
+models/
+build/
+dist/
+BioImage Explorer/
+_to_delete/
+_upgrade.log
+bioimage-error.log
+# images and downloads are not in the repository; scripts/ recreate them
+dataset/_downloads/
+dataset/*/gallery/
+dataset/*/queries/
+dataset/*/excluded/
+dataset/*.partial/
